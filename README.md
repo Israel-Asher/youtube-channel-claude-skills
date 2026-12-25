@@ -6,6 +6,8 @@ Eleven free Claude Code skills for YouTube workflows. Each folder name is the sl
 
 Clone this repository into your project, or copy `.claude/skills/` into an existing Claude Code project. To install for your user account, copy the skill folders into `~/.claude/skills/`. Restart Claude Code or start a new session after installing.
 
+The repository also includes a `youtube-channel-manager` subagent in `.claude/agents/`. It preloads all 11 skills and routes work to the relevant workflow. Copy that file into `~/.claude/agents/` for user-level use.
+
 ## Skills
 
 | Command | Use it for |
